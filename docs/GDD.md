@@ -4,8 +4,8 @@ Description: Game design document for The Village - the top-down, A Link to the 
 Author: Jose-Jorge HERNANDEZ
 Company: Parlee Conseiller, Inc.
 Date: 2026-05-26
-Last edit date: 2026-10-21
-Version: 2.13.0
+Last edit date: 2026-12-10
+Version: 2.13.1
 -->
 
 # Game Design Document — The Village
@@ -18,7 +18,7 @@ Living document. Updated with every design decision. Phases and their status: `R
 |---|---|
 | Genre | Top-down 2D action-adventure (overworld + dungeons) |
 | Inspiration | *The Legend of Zelda: A Link to the Past* — same mechanics, framing and visual language |
-| Trilogy position | **Game 1 (prequel).** Game 2 is *The Village — Chapel of Dreams* (`H:\DEV\TheVillage-ChapelOfDreams`, SotN-style) |
+| Trilogy position | **Game 1 (prequel).** Game 2 is *The Village — Chapel of Dreams* (`I:\DEV\GoDGuilD\TheVillage-ChapelOfDreams`, SotN-style) |
 | Engine | Godot 4.7.2, GDScript |
 | Render | 384×216 (16:9, same as Chapel of Dreams), integer scale, nearest filter, 16 px tiles |
 | Platform | Windows first (Linux/macOS exports later) |

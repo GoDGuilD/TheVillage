@@ -4,8 +4,8 @@ Description: Dated record of all relevant changes to The Village, reconstructed 
 Author: Jose-Jorge HERNANDEZ
 Company: Parlee Conseiller, Inc.
 Date: 2026-05-26
-Last edit date: 2026-11-09
-Version: 5.13.0
+Last edit date: 2026-12-10
+Version: 5.14.0
 -->
 
 # Changelog — The Village
@@ -22,6 +22,9 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 > timeline and the reasoning behind this changelog's structure.
 
 ---
+
+## [8.1.2] - 2026-12-10
+- Paths updated after the dev tree moved from `H:\DEV` to `I:\DEV` (grouped by owner): documentation and comments now name the new locations; no behavior change.
 
 ## [8.1.1] - 2026-11-09 — Hide the Godot boot splash
 

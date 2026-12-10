@@ -4,14 +4,14 @@ Description: Project-specific guidance for AI-assisted development on The Villag
 Author: Jose-Jorge HERNANDEZ
 Company: Parlee Conseiller, Inc.
 Date: 2026-06-01
-Last edit date: 2026-10-21
-Version: 2.13.0
+Last edit date: 2026-12-10
+Version: 2.13.1
 -->
 
 # The Village
 
 Top-down 2D action-adventure inspired by *A Link to the Past* — game 1 (prequel) of The Village trilogy.
-Game 2 is `H:\DEV\TheVillage-ChapelOfDreams` (SotN-style): **the architecture, tooling and testing method are
+Game 2 is `I:\DEV\GoDGuilD\TheVillage-ChapelOfDreams` (SotN-style): **the architecture, tooling and testing method are
 ported from it** — read its CLAUDE.md for the long list of Godot gotchas already paid for.
 
 - Godot 4.7.2 at `F:\Software\Godot` (use `Godot_v4.7.2-stable_win64_console.exe`).
